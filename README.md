@@ -2,6 +2,14 @@
 
 Predicts which telecom customers are likely to leave, using Logistic Regression in a Snowflake Notebook and a Streamlit in Snowflake dashboard.
 
+## About the model
+- Problem: predict which telecom customers are likely to leave.
+- Data: 7,043 rows and 21 columns; 26.5% of customers have left.
+- Model: Logistic Regression, chosen because it is simple and suited to yes/no predictions.
+- Cleaning: 11 blank TotalCharges values filled with 0; text columns one-hot encoded.
+- Training: 80% train, 20% test, with feature scaling.
+- Test result: accuracy 82%, churn precision 69%, churn recall 60%.
+
 ## Files
 - `setup.sql`: database setup and check queries
 - `churn_model.ipynb`: EDA, cleaning, model training and predictions
